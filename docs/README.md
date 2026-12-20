@@ -8,5 +8,4 @@ SecretMessage (VCL) is one of [Richèl Bilderbeek's tools](https://richelbilderb
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/SecretMessageVcl)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
